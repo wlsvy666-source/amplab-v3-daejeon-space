@@ -1,0 +1,9 @@
+node_modules/
+.wrangler/
+.dev.vars
+.env
+__pycache__/
+*.pyc
+docs/
+CLAUDE.md
+작업정리_*.md

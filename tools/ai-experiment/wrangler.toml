@@ -1,0 +1,8 @@
+# AI 분류 실험용 작은 Worker. 본 사이트(worker/)와 따로 돈다. 배포하지 않고 `wrangler dev` 로만 쓴다.
+# Workers AI 는 로컬에서도 Cloudflare 계정으로 불리므로 `wrangler login` 이 먼저 필요하다.
+name = "ai-experiment-local"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[ai]
+binding = "AI"

@@ -1,0 +1,9 @@
+name = "daejeon-startup-space-deadlines"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# 인증키는 여기 쓰지 마세요. 아래 명령으로 비밀값(secret)으로 넣습니다.
+#   npx wrangler secret put KSTARTUP_API_KEY
+# 로컬에서 시험할 때는 같은 폴더에 .dev.vars 파일을 만들고
+#   KSTARTUP_API_KEY=발급받은키
+# 한 줄을 넣으면 됩니다. (.dev.vars 는 .gitignore 에 들어 있어 GitHub에 올라가지 않아요)
